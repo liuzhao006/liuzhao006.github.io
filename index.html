@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>遂宁职业学院</title>
+  <!-- 引入样式表 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 首页内容 不知道为什么，必须加这个才可以让综合新闻板块鼠标悬浮正常切换-->
+  <main class="container" style="display: none;">
+    <button id="myBtn"></button>
+  </main>
+
+<!-- 新导航栏：蓝色背景 + 左logo + 右菜单 + 搜索图标 -->
+<div class="navbar-new">
+  <div class="navbar-container">
+    <!-- 左侧Logo -->
+    <div class="navbar-logo">
+      <img src="images/logo.jpg" alt="遂宁职业学院校徽" class="logo-img">
+    </div>
+
+<ul class="navbar-menu">
+  <li><a href="#">主页</a></li>
+  <!-- 学校概况 + 下拉菜单 -->
+  <li class="menu-item has-dropdown">
+    <a href="https://suiningc.edu.cn/xxgk1/xxjj.htm" class="menu-link">学校概况</a>
+    <!-- 白色下拉菜单 -->
+    <ul class="dropdown-menu">
+      <li><a href="https://suiningc.edu.cn/xxgk1/xxjj.htm">学校简介</a></li>
+      <li><a href="https://suiningc.edu.cn/xxgk1/xxzc.htm">学校章程</a></li>
+      <li><a href="https://suiningc.edu.cn/xxgk1/sfyx.htm">三风一训</a></li>
+      <li><a href="https://suiningc.edu.cn/xxgk1/xxbs.htm">学校标识</a></li>
+      <li><a href="https://suiningc.edu.cn/xxgk1/lxfs.htm">联系方式</a></li>
+    </ul>
+  </li>
+  <li class="menu-item has-dropdown">
+    <a href="https://suiningc.edu.cn/dqgz.htm" class="menu-link">党群工作</a>
+    <!-- 白色下拉菜单 -->
+    <ul class="dropdown-menu">
+      <li><a href="https://suiningc.edu.cn/dqgz/zzgj.htm">组织构建</a></li>
+      <li><a href="https://suiningc.edu.cn/dqgz/dqtz.htm">党群通知</a></li>
+      <li><a href="https://suiningc.edu.cn/dqgz/dqdt.htm">党群动态</a></li>
+      <li><a href="https://suiningc.edu.cn/dqgz/llxx.htm">理论学习</a></li>
+      <li><a href="https://suiningc.edu.cn/dqgz/wjxz.htm">文件下载</a></li>
+      <li><a href="https://suiningc.edu.cn/dqgz/qndys.htm">青年党员说</a></li>
+    </ul>
+  </li>
+  <li class="menu-item has-dropdown">
+    <a href="https://suiningc.edu.cn/jxdw.htm" class="menu-link">教学单位</a>
+    <!-- 白色下拉菜单 -->
+    <ul class="dropdown-menu">
+      <li><a href="https://suiningc.edu.cn/jxdw/wngzxy.htm">五年高职学院</a></li>
+      <li><a href="https://suiningc.edu.cn/jxdw/jtjzxy.htm">交通建筑学院</a></li>
+      <li><a href="https://suiningc.edu.cn/jxdw/xxgcxy.htm">信息工程学院</a></li>
+      <li><a href="https://suiningc.edu.cn/jxdw/yywsxy.htm">医药卫生学院</a></li>
+    </ul>
+  </li>
+  <li><a href="https://www.suiningc.edu.cn/zsw/">招生在线</a></li>
+  <li class="menu-item has-dropdown">
+    <a href="https://suiningc.edu.cn/jyjx.htm" class="menu-link">教育教学</a>
+    <!-- 白色下拉菜单 -->
+    <ul class="dropdown-menu">
+      <li><a href="https://suiningc.edu.cn/jyjx/bmjj.htm">部门简介</a></li>
+      <li><a href="https://suiningc.edu.cn/jyjx/xwgg.htm">新闻公告</a></li>
+      <li><a href="https://suiningc.edu.cn/jyjx/rcpy.htm">人才培养</a></li>
+      <li><a href="https://suiningc.edu.cn/jyjx/sjjx.htm">实践教学</a></li>
+      <li><a href="https://suiningc.edu.cn/jyjx/jyjg.htm">教研教改</a></li>
+      <li><a href="https://suiningc.edu.cn/jyjx/gzzd.htm">规章制度</a></li>
+      <li><a href="https://suiningc.edu.cn/jyjx/jxfw.htm">教学服务</a></li>
+    </ul>
+  </li>
+  <li class="menu-item has-dropdown">
+    <a href="https://suiningc.edu.cn/xsfz.htm" class="menu-link">学生发展</a>
+    <!-- 白色下拉菜单 -->
+    <ul class="dropdown-menu">
+      <li><a href="https://suiningc.edu.cn/xsfz/bmjj.htm">部门简介</a></li>
+      <li><a href="https://suiningc.edu.cn/xsfz/tzgg.htm">通知公告</a></li>
+      <li><a href="https://suiningc.edu.cn/xsfz/gzzd.htm">规章制度</a></li>
+      <li><a href="https://suiningc.edu.cn/xsfz/jygz.htm">就业工作</a></li>
+      <li><a href="https://suiningc.edu.cn/xsfz/zzgz.htm">资助工作</a></li>
+      <li><a href="https://suiningc.edu.cn/xsfz/xljk.htm">心理健康</a></li>
+      <li><a href="https://suiningc.edu.cn/xsfz/aqwd.htm">安全稳定</a></li>
+      <li><a href="https://suiningc.edu.cn/xsfz/zbgzz.htm">征兵工作站</a></li>
+      <li><a href="https://suiningc.edu.cn/xsfz/xzzx.htm">下载中心</a></li>
+    </ul>
+  </li>  
+  <li><a href="https://suiningc.edu.cn/szzp.htm">遂职招聘</a></li>
+    <li class="menu-item has-dropdown">
+    <a href="https://suiningc.edu.cn/jjsz.htm" class="menu-link">聚焦遂职</a>
+    <!-- 白色下拉菜单 -->
+    <ul class="dropdown-menu">
+      <li><a href="https://suiningc.edu.cn/jjsz/zhxw.htm">综合新闻</a></li>
+      <li><a href="https://suiningc.edu.cn/jjsz/mtjj.htm">媒体聚焦</a></li>
+      <li><a href="https://suiningc.edu.cn/jjsz/szyx.htm">遂职影像</a></li>
+      <li><a href="https://suiningc.edu.cn/jjsz/szxmt.htm">遂职新媒体</a></li>
+    </ul>
+  </li>
+</ul>
+
+    <!-- 搜索图标 -->
+    <div class="navbar-search" style="display: none;">
+      <svg t="1742457600000" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="1000" width="24" height="24">
+        <path d="M840.4 744.5c-13.3-13.3-34.9-13.3-48.2 0L645.8 890.9c-13.3 13.3-13.3 34.9 0 48.2s34.9 13.3 48.2 0l146.4-146.4c13.3-13.3 13.3-34.9 0-48.2zM448 768a320 320 0 1 0 0-640 320 320 0 0 0 0 640z" fill="white"></path>
+      </svg>
+    </div>
+  </div>
+</div>
+
+    <!-- banner轮播图 -->
+<div class="banner-container">
+  <div class="banner-slider">
+    <!-- banner图片列表 -->
+    <div class="banner-slides">
+      <img src="images/banner/banner1.jpg" alt="banner1" class="banner-slide">
+      <img src="images/banner/banner2.jpg" alt="banner2" class="banner-slide">
+      <img src="images/banner/banner3.jpg" alt="banner3" class="banner-slide">
+    </div>
+    <!-- 左右切换按钮 -->
+    <button class="banner-btn prev-btn" style="position: absolute; top: 45%;">
+      <span style="position: absolute; top: -4px; left: 12px;">&lsaquo;</span>
+    </button>
+    <button class="banner-btn next-btn" style="position: absolute; top: 45%;">
+      <span style="position: absolute; top: -4px; right: 12px;">&rsaquo;</span>
+    </button>
+    <!-- 底部圆点指示器 -->
+    <div class="banner-dots"></div>
+  </div>
+</div>
+
+<!-- 返回顶部 -->
+<div class="back-to-top" id="backToTop" ></div>
+
+<!-- 招生专栏板块 -->
+<div class="admission-section">
+  <div class="admission-container">
+    <!-- 左侧文字区域 -->
+    <div class="admission-left">
+      <h2 class="section-title">招生专栏</h2>
+      <a href="https://mp.weixin.qq.com/s/fueG1dtnZ31zF9sf3ctWRw" class="admission-link" >欢迎填报遂宁职业学院，专业选择面广、计划数充足，学校代码5882！</a>
+      <a href="https://suiningc.com/zsw/" class="entry-link">招生入口 →</a>
+    </div>
+<!-- 右侧大图（固定图，无轮播） -->
+<div class="admission-right">
+  <div class="admission-banner">
+    <img src="/images/zhaosheng.png" alt="招生宣传图">
+  </div>
+</div>
+  </div>
+
+  <!-- 底部三个小板块 -->
+  <div class="admission-cards">
+    <div class="card-item">
+      <img src="https://picsum.photos/400/200?random=30" alt="精彩不止一面" class="card-bg">
+      <div class="card-content">
+        <h3>精彩不止一面，成长无限可能</h3>
+        <span class="card-date">2026-03-13</span>
+        <a href="https://suiningc.com/zsw/" class="card-link"></a>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="https://picsum.photos/400/200?random=31" alt="精准育才" class="card-bg">
+      <div class="card-content">
+        <h3>精准育才，直通名企</h3>
+        <span class="card-date">2026-03-13</span>
+        <a href="https://suiningc.com/zsw/" class="card-link"></a>
+      </div>
+    </div>
+    <div class="card-item">
+      <img src="https://picsum.photos/400/200?random=32" alt="人人成才" class="card-bg">
+      <div class="card-content">
+        <h3>人人成才，就业硬核</h3>
+        <span class="card-date">2026-03-13</span>
+        <a href="https://suiningc.com/zsw/" class="card-link"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 栏目切换板块 -->
+<div class="news-section-wrap">
+  <div class="tab-section">
+    <!-- 顶部标签栏 -->
+    <div class="tab-nav">
+      <div class="tab-item active" data-tab="news">综合新闻</div>
+      <div class="tab-item" data-tab="student">学生工作</div>
+      <div class="tab-item" data-tab="admit">招生在线</div>
+      <div class="tab-item" data-tab="evaluate">迎评促建</div>
+      <div class="tab-item" data-tab="info">信息公开</div>
+    </div>
+
+    <!-- 内容容器：左图右列表 -->
+    <div class="tab-content">
+      <!-- 综合新闻 -->
+      <div class="tab-panel active" id="news">
+        <div class="panel-left">
+          <img src="https://picsum.photos/600/400?random=10" alt="综合新闻大图">
+        </div>
+        <div class="panel-right">
+          <h2>综合新闻</h2>
+          <ul class="news-list">
+            <li><a href="#">关于车辆及人员进出校园通知</a><span>2023-09-05</span></li>
+            <li><a href="#">遂宁职业学院成功举办“三八”国际妇女节健康主题活动</a><span>2026-03-11</span></li>
+            <li><a href="#">遂宁职业学院开展2025-2026学年第二学期期初教学检查</a><span>2026-03-11</span></li>
+            <li><a href="#">遂职·赋能 | 遂宁职业学院召开2025-2026学年第二学期期初全体教职工大会</a><span>2026-03-07</span></li>
+          </ul>
+          <button class="more-btn">查看更多</button>
+        </div>
+      </div>
+
+      <!-- 学生工作 -->
+      <div class="tab-panel" id="student">
+        <div class="panel-left">
+          <img src="https://picsum.photos/600/400?random=11" alt="学生工作大图">
+        </div>
+        <div class="panel-right">
+          <h2>学生工作</h2>
+          <ul class="news-list">
+            <li><a href="#">2026年春季学期学生返校须知</a><span>2026-02-20</span></li>
+            <li><a href="#">校园文化艺术节活动预告</a><span>2026-03-05</span></li>
+            <li><a href="#">学生资助政策解读</a><span>2026-03-01</span></li>
+            <li><a href="#">心理健康咨询服务安排</a><span>2026-02-28</span></li>
+          </ul>
+          <button class="more-btn">查看更多</button>
+        </div>
+      </div>
+
+      <!-- 招生在线 -->
+      <div class="tab-panel" id="admit">
+        <div class="panel-left">
+          <img src="https://picsum.photos/600/400?random=12" alt="招生在线大图">
+        </div>
+        <div class="panel-right">
+          <h2>招生在线</h2>
+          <ul class="news-list">
+            <li><a href="#">2026年单独招生章程</a><span>2026-03-01</span></li>
+            <li><a href="#">专业介绍及就业前景</a><span>2026-02-25</span></li>
+            <li><a href="#">新生报到流程指南</a><span>2026-02-20</span></li>
+            <li><a href="#">招生咨询热线及QQ群</a><span>2026-02-18</span></li>
+          </ul>
+          <button class="more-btn">查看更多</button>
+        </div>
+      </div>
+
+      <!-- 迎评促建 -->
+      <div class="tab-panel" id="evaluate">
+        <div class="panel-left">
+          <img src="https://picsum.photos/600/400?random=13" alt="迎评促建大图">
+        </div>
+        <div class="panel-right">
+          <h2>迎评促建</h2>
+          <ul class="news-list">
+            <li><a href="#">评估工作实施方案</a><span>2026-01-15</span></li>
+            <li><a href="#">各部门迎评工作进展通报</a><span>2026-02-10</span></li>
+            <li><a href="#">专家进校考察日程安排</a><span>2026-03-02</span></li>
+            <li><a href="#">以评促建成果展示</a><span>2026-03-08</span></li>
+          </ul>
+          <button class="more-btn">查看更多</button>
+        </div>
+      </div>
+
+      <!-- 信息公开 -->
+      <div class="tab-panel" id="info">
+        <div class="panel-left">
+          <img src="https://picsum.photos/600/400?random=14" alt="信息公开大图">
+        </div>
+        <div class="panel-right">
+          <h2>信息公开</h2>
+          <ul class="news-list">
+            <li><a href="#">学校年度财务公开报告</a><span>2026-01-20</span></li>
+            <li><a href="#">人事招聘信息公示</a><span>2026-02-15</span></li>
+            <li><a href="#">教学质量年度报告</a><span>2026-03-05</span></li>
+            <li><a href="#">规章制度修订公告</a><span>2026-02-28</span></li>
+          </ul>
+          <button class="more-btn">查看更多</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- 特色专业 + 微视频 组合板块 -->
+<div class="feature-video-section">
+  <div class="container-1400">
+    <div class="flex-row">
+      <!-- 左侧：无缝循环轮播（一次显示3张） -->
+      <div class="left-col">
+        <div class="section-head">
+          <h2>特色专业</h2>
+          <div class="carousel-controls">
+            <button id="prevBtn"><</button>
+            <button id="nextBtn">></button>
+          </div>
+        </div>
+        <div class="carousel-container">
+          <div class="carousel-list" id="carouselList">
+            
+            <!-- 直接放卡片，不用分组！ -->
+            <a href="#" class="feature-card">
+              <img src="/images/xiaofangzhuanye.png" alt="专业">
+              <div class="card-info">
+                <h3>建筑消防技术专业</h3>
+                <p>筑“防火墙”，护千万家</p>
+              </div>
+            </a>
+
+            <a href="#" class="feature-card">
+              <img src="/images/kangfuzhuanye.png" alt="专业">
+              <div class="card-info">
+                <h3>康复治疗技术专业</h3>
+                <p>精心呵护，健康赋能</p>
+              </div>
+            </a>
+
+            <a href="#" class="feature-card">
+              <img src="/images/xinlizixunzhuanye.jpg" alt="专业">
+              <div class="card-info">
+                <h3>心理咨询专业</h3>
+                <p>“心”之所向，大有可为</p>
+              </div>
+            </a>
+
+            <a href="#" class="feature-card">
+              <img src="/images/jisuanjizhuanye.png" alt="专业">
+              <div class="card-info">
+                <h3>计算机应用技术专业</h3>
+                <p>连接技术，创新未来</p>
+              </div>
+            </a>
+
+            <a href="#" class="feature-card">
+              <img src="/images/gaotiefuwuzhuanye.png" alt="专业">
+              <div class="card-info">
+                <h3>高速铁路客运服务</h3>
+                <p>载梦而行，不负韶华</p>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </div>
+      <!-- 右侧：微视频 -->
+      <div class="right-col">
+        <div class="section-head">
+          <h2>微视频</h2>
+          <a href="http://www.suiningc.edu.cn/index/wsp.htm" class="view-more">查看更多&gt;</a>
+        </div>
+        <div class="video-box">
+          <video 
+            src="/images/s.mp4" 
+            muted 
+            autoplay 
+            loop 
+            playsinline
+            controls        
+          >
+            <!-- <source src="/images/s.mp4" type="video/mp4"> -->
+          </video>
+          <p class="video-desc">走进遂职 与你共创未来</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 新增蔚蓝色全屏导航板块 -->
+<div class="blue-nav-section">
+  <div class="blue-nav-container">
+    <!-- 党建网 -->
+    <a href="https://suiningc.edu.cn/dqgz.htm" target="_blank" class="nav-item">
+      <img src="/images/djwlogo.jpg" alt="党建网" class="nav-icon">
+      <span class="nav-text">党建网</span>
+    </a>
+    <!-- 招生网 -->
+    <a href="https://suiningc.edu.cn/zsw/" target="_blank" class="nav-item">
+      <img src="/images/zswlogo.jpg" alt="招生网" class="nav-icon">
+      <span class="nav-text">招生网</span>
+    </a>
+    <!-- 教务网 -->
+    <a href="https://suiningc.edu.cn/jxdw.htm" target="_blank" class="nav-item">
+      <img src="/images/jwwlogo.jpg" alt="教务网" class="nav-icon">
+      <span class="nav-text">教务网</span>
+    </a>
+    <!-- 学生服务 -->
+    <a href="https://suiningc.edu.cn/xsfz.htm" target="_blank" class="nav-item">
+      <img src="/images/xsfwlogo.jpg" alt="学生服务" class="nav-icon">
+      <span class="nav-text">学生服务</span>
+    </a>
+    <!-- OA系统 -->
+    <a href="http://oa.suiningc.com:8998/seeyon/index.jsp" target="_blank" class="nav-item">
+      <img src="/images/oalogo.jpg" alt="OA系统" class="nav-icon">
+      <span class="nav-text">OA系统</span>
+    </a>
+    <!-- 人才招聘 -->
+    <a href="https://www.zhaopin.com/companydetail/CZL1465520260.htm?type__1529=n4%2Bx0DcDgDnDu7%2B3DsIox7w4xsop%2BhD&alichlgref=https%3A%2F%" target="_blank" class="nav-item">
+      <img src="/images/zplogo.jpg" alt="人才招聘" class="nav-icon">
+      <span class="nav-text">人才招聘</span>
+    </a>
+  </div>
+</div>
+
+
+<!-- 遂职影像板块 -->
+<section class="suizhi-image-section">
+  <!-- 标题 -->
+  <h2 class="suizhi-image-section-title">遂职影像</h2>
+  
+  <!-- 3行6列图片网格布局 -->
+  <div class="image-grid">
+    <!-- 第一行：1-4列（普通图），5-6列（右上角大图） -->
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/1.jpg" alt="遂职影像1">
+    </a>
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/2.jpg" alt="遂职影像2">
+    </a>
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/6.jpg" alt="遂职影像3">
+    </a>
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/4.jpg" alt="遂职影像4">
+    </a>
+    <!-- 右上角大图：第一行5-6列 + 第二行5-6列（跨2行2列） -->
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item large top-right">
+      <img src="images/photo/10.jpg" alt="遂职影像5">
+    </a>
+
+    <!-- 第二行：1-2列（普通图），3-4列（左下角大图），5-6列（被右上角大图覆盖） -->
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/7.jpg" alt="遂职影像7">
+    </a>
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/8.jpg" alt="遂职影像8">
+    </a>
+    <!-- 左下角大图（链接6）：第二行1-2列 + 第三行1-2列（跨2行2列） -->
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item large bottom-left">
+      <img src="images/photo/3.jpg" alt="遂职影像6">
+    </a>
+
+    <!-- 第三行：1-2列（普通图），3-4列（被左下角大图覆盖），5-6列（普通图） -->
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/9.jpg" alt="遂职影像9">
+    </a>
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/5.jpg" alt="遂职影像10">
+    </a>
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/11.jpg" alt="遂职影像11">
+    </a>
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="image-item normal">
+      <img src="images/photo/12.jpg" alt="遂职影像12">
+    </a>
+  </div>
+
+  <!-- 查看更多按钮 -->
+  <div class="more-btn-wrapper">
+    <a href="https://suiningc.edu.cn/jjsz/szyx.htm" target="_blank" class="more-btn">查看更多</a>
+  </div>
+</section>
+
+
+
+<div class="number_content clearfix">
+  <div class="container">
+    <ul class="clearfix row number-list">
+      <!-- 每个li移除onmouseover/onmouseout，改为CSS类控制 -->
+      <li class="number-card">
+        <div>
+          <div class="icon number-icon" title="总规划占地850亩">
+            <img src="/images/little/1.png" alt="图片" style="height:40px">
+          </div>
+          <p class="number stats-number" style="font-weight:700;font-size:42px;margin:16px 0 8px">
+            <span class="counterDX" data-target="850">0</span>
+            <span class="unit"><sup style="font-size:24px">+</sup></span>
+          </p>
+          <p class="title" style="font-size:14px;color:#666">总规划占地850亩</p>
+        </div>
+      </li>
+
+      <li class="number-card">
+        <div>
+          <div class="icon number-icon" title="设计学生规模2万名">
+            <img src="/images/little/2.png" alt="图片" style="height:40px">
+          </div>
+          <p class="number stats-number" style="font-weight:700;font-size:42px;margin:16px 0 8px">
+            <span class="counterDX" data-target="20000" data-unit="2w">0</span>
+            <span class="unit"><sup style="font-size:24px">+</sup></span>
+          </p>
+          <p class="title" style="font-size:14px;color:#666">设计学生规模2万名</p>
+        </div>
+      </li>
+
+      <li class="number-card">
+        <div>
+          <div class="icon number-icon" title="30余个专业及专业方向">
+            <img src="/images/little/3.png" alt="图片" style="height:40px">
+          </div>
+          <p class="number stats-number" style="font-weight:700;font-size:42px;margin:16px 0 8px">
+            <span class="counterDX" data-target="30">0</span>
+            <span class="unit"><sup style="font-size:24px">+</sup></span>
+          </p>
+          <p class="title" style="font-size:14px;color:#666">30余个专业及专业方向</p>
+        </div>
+      </li>
+
+      <li class="number-card">
+        <div>
+          <div class="icon number-icon" title="现有教师600余名">
+            <img src="/images/little/4.png" alt="图片" style="height:40px">
+          </div>
+          <p class="number stats-number" style="font-weight:700;font-size:42px;margin:16px 0 8px">
+            <span class="counterDX" data-target="600">0</span>
+            <span class="unit"><sup style="font-size:24px">+</sup></span>
+          </p>
+          <p class="title" style="font-size:14px;color:#666">现有教师600余名</p>
+        </div>
+      </li>
+
+      <li class="number-card">
+        <div>
+          <div class="icon number-icon" title="教学科研仪器设备总值超5000万元">
+            <img src="/images/little/5.png" alt="图片" style="height:40px">
+          </div>
+          <p class="number stats-number" style="font-weight:700;font-size:42px;margin:16px 0 8px">
+            <span class="counterDX" data-target="50000000" data-unit="5000w">0</span>
+            <span class="unit"><sup style="font-size:24px">+</sup></span>
+          </p>
+          <p class="title" style="font-size:14px;color:#666">教学科研仪器设备总值超5000万元</p>
+        </div>
+      </li>
+
+      <li class="number-card">
+        <div>
+          <div class="icon number-icon" title="馆藏纸质图书51.7万册">
+            <img src="/images/little/6.png" alt="图片" style="height:40px">
+          </div>
+          <p class="number stats-number" style="font-weight:700;font-size:42px;margin:16px 0 8px">
+            <span class="counterDX" data-target="517000" data-unit="51.7w">0</span>
+            <span class="unit"><sup style="font-size:24px">+</sup></span>
+          </p>
+          <p class="title" style="font-size:14px;color:#666">馆藏纸质图书51.7万册</p>
+        </div>
+      </li>
+
+      <li class="number-card">
+        <div>
+          <div class="icon number-icon" title="规划学生社团">
+            <img src="/images/little/7.png" alt="图片" style="height:40px">
+          </div>
+          <p class="number stats-number" style="font-weight:700;font-size:42px;margin:16px 0 8px">
+            <span class="counterDX" data-target="40">0</span>
+            <span class="unit"><sup style="font-size:24px">+</sup></span>
+          </p>
+          <p class="title" style="font-size:14px;color:#666">规划学生社团</p>
+        </div>
+      </li>
+
+      <li class="number-card">
+        <div>
+          <div class="icon number-icon" title="距高铁站10分钟可达">
+            <img src="/images/little/8.png" alt="图片" style="height:40px">
+          </div>
+          <p class="number stats-number" style="font-weight:700;font-size:42px;margin:16px 0 8px">
+            <span class="counterDX" data-target="10">0</span>
+            <span class="unit"><sup style="font-size:24px"></sup></span>
+          </p>
+          <p class="title" style="font-size:14px;color:#666">距高铁站10分钟可达</p>
+        </div>
+      </li>
+    </ul>
+    <script>_showDynClickBatch(['dynclicks_u22_1018','dynclicks_u22_1017','dynclicks_u22_1016','dynclicks_u22_1015','dynclicks_u22_1014','dynclicks_u22_1013','dynclicks_u22_1012','dynclicks_u22_1011'],[1018,1017,1016,1015,1014,1013,1012,1011],"wbnews", 2098532883)</script>
+  </div>
+</div>
+
+
+
+
+<!-- 遂职新媒体板块 -->
+<section class="suizhi-media-section">
+  <!-- 标题 -->
+  <h2 class="suizhi-media-section-title">遂职新媒体</h2>
+
+  <!-- 2行2列图片网格 -->
+  <div class="media-grid">
+    <!-- 图片1 -->
+    <a href="https://mp.weixin.qq.com/s/MLsjZ4FOYbWiOcs4gkD7Gg" target="_blank" class="media-item">
+      <img src="images/media/1.webp" alt="初七启程，福顺四季！">
+      <div class="media-title">初七启程，福顺四季！</div>
+    </a>
+    <!-- 图片2 -->
+    <a href="https://mp.weixin.qq.com/s/BeyJZdyYpRXd-bLISAnv8g" target="_blank" class="media-item">
+      <img src="images/media/2.webp" alt="遂职·校园 | 寒假安全不“打烊”！这份安全提示指南请查收~">
+      <div class="media-title">遂职·校园 | 寒假安全不“打烊”！这份安全提示指南请查收~</div>
+    </a>
+    <!-- 图片3 -->
+    <a href="https://mp.weixin.qq.com/s/j-mpkNQavFqdG0m-yHMcfg" target="_blank" class="media-item">
+      <img src="images/media/3.png" alt="遂职·节气 | 岁暮清寒，遥祝学子安康~">
+      <div class="media-title">遂职·节气 | 岁暮清寒，遥祝学子安康~</div>
+    </a>
+    <!-- 图片4 -->
+    <a href="https://suiningc.com/info/1097/9981.htm" target="_blank" class="media-item">
+      <img src="images/media/4.png" alt="遂职·2025 | 收藏四季，奔赴下一程">
+      <div class="media-title">遂职·2025 | 收藏四季，奔赴下一程</div>
+    </a>
+  </div>
+
+  <!-- 查看更多按钮 -->
+  <div class="media-more-btn">
+    <a href="https://suiningc.com/jjsz/szxmt.htm" target="_blank" class="more-btn">查看更多</a>
+  </div>
+</section>
+
+
+
+<!-- 页脚基础信息板块 -->
+<footer class="suizhi-footer">
+  <div class="footer-container">
+    <!-- 顶部：校徽+校名+校训 -->
+    <div class="footer-header">
+      <div class="footer-logo">
+        <img src="images/logo.jpg" alt="遂宁职业学院校徽">
+      </div>
+    </div>
+    <div class="footer-motto">
+      <p>明德 至善 博学 笃行</p>
+    </div>
+
+    <!-- 中间：四栏内容 -->
+    <div class="footer-content">
+      <!-- 联系我们 -->
+      <div class="footer-col">
+        <h3>联系我们</h3>
+        <p>地址：四川省遂宁市船山区空港大道30号</p>
+        <p>电话：0825-6188999；0825-6199888</p>
+        <p>邮箱：snzyxy@126.com</p>
+      </div>
+
+      <!-- 导航 -->
+      <div class="footer-col">
+        <h3>导航</h3>
+        <ul>
+          <li><a href="#">主页</a></li>
+          <li><a href="https://suiningc.edu.cn/xxgk1/xxjj.htm">学校概况</a></li>
+          <li><a href="https://suiningc.edu.cn/dqgz.htm">党群工作</a></li>
+          <li><a href="https://suiningc.edu.cn/jxdw.htm">教学单位</a></li>
+          <li><a href="https://www.suiningc.edu.cn/zsw/">招生在线</a></li>
+          <li><a href="https://suiningc.edu.cn/jyjx.htm">教育教学</a></li>
+          <li><a href="https://suiningc.edu.cn/xsfz.htm">学生发展</a></li>
+          <li><a href="https://suiningc.edu.cn/szzp.htm">遂职招聘</a></li>
+          <li><a href="https://suiningc.edu.cn/jjsz.htm">聚焦遂职</a></li>
+        </ul>
+      </div>
+
+      <!-- 教学单位 -->
+      <div class="footer-col">
+        <h3>教学单位</h3>
+        <ul>
+          <li><a href="https://suiningc.edu.cn/jxdw/wngzxy.htm">五年高职学院</a></li>
+          <li><a href="https://suiningc.edu.cn/jxdw/jtjzxy.htm">交通建筑学院</a></li>
+          <li><a href="https://suiningc.edu.cn/jxdw/xxgcxy.htm">信息工程学院</a></li>
+          <li><a href="https://suiningc.edu.cn/jxdw/yywsxy.htm">医药卫生学院</a></li>
+        </ul>
+      </div>
+
+      <!-- 二维码 -->
+      <div class="footer-col qr-col">
+        <h3>二维码</h3>
+        <div class="qr-list">
+          <div class="qr-item">
+            <img src="images/douyin.jpg" alt="抖音">
+            <p>抖音</p>
+          </div>
+          <div class="qr-item">
+            <img src="/images/weibo.jpg" alt="微博">
+            <p>微博</p>
+          </div>
+          <div class="qr-item">
+            <img src="/images/weixin.jpg" alt="微信">
+            <p>微信</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 友情链接 -->
+    <div class="footer-links">
+      <h3>友情链接</h3>
+      <div class="links-list">
+        <a href="http://www.moe.gov.cn/" target="_blank">教育部网站</a>|
+        <a href="http://www.chinaedu.edu.cn/" target="_blank">中国教育信息网</a>|
+        <a href="http://www.youth.cn/" target="_blank">中国青年网</a>|
+        <a href="http://www.scedu.net/" target="_blank">四川教育网</a>|
+        <a href="http://www.sc.gov.cn/" target="_blank">四川省人民政府</a>|
+        <a href="http://www.sczjw.com/" target="_blank">四川职教网</a>|
+        <a href="http://edu.people.com.cn/" target="_blank">教育-人民网</a>|
+        <a href="http://www.swjtu.edu.cn/" target="_blank">西南交通大学</a>|
+        <a href="http://www.gxgl.gov.cn/" target="_blank">四川高校网络理政平台</a>
+      </div>
+    </div>
+
+<!-- 底部版权 -->
+<div class="footer-bottom">
+  <p>
+    <a href="#">遂宁职业学院</a> 
+    <a href="https://beian.miit.gov.cn/" target="_blank">蜀ICP备2023022036号</a> 
+    网站支持IPv6
+  </p>
+</div>
+  </div>
+</footer>
+
+
+  <!-- 引入脚本 -->
+  <script src="js/script.js"></script>
+
+  <script>
+// 动态数字计数函数（兼容整数/带单位/小数）
+function animateCounter(element, targetNum, displayText = '', duration = 2000) {
+  let current = 0;
+  const step = targetNum / (duration / 16); // 60帧/秒
+  const timer = setInterval(() => {
+    current += step;
+    if (current >= targetNum) {
+      clearInterval(timer);
+      current = targetNum;
+      // 优先显示自定义文本（如 2、51.7），否则显示整数
+      element.textContent = displayText ? displayText : Math.floor(current);
+    } else {
+      // 动画过程中显示整数
+      element.textContent = Math.floor(current);
+    }
+  }, 16);
+}
+
+// 简化版：页面加载后立即执行动画（适合板块在页面顶部）
+document.addEventListener('DOMContentLoaded', function() {
+  // 遍历所有计数器
+  document.querySelectorAll('.counterDX').forEach(el => {
+    const target = Number(el.dataset.target); // 从data-target取目标数字
+    const display = el.dataset.unit || '';    // 从data-unit取显示文本
+    if (!isNaN(target)) {
+      animateCounter(el, target, display);
+    }
+  });
+});
+</script>
+
+<script>
+// 返回顶部
+(function() {
+  const backToTopBtn = document.getElementById('backToTop');
+  if (!backToTopBtn) return;
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 300) {
+      backToTopBtn.style.display = 'flex';
+    } else {
+      backToTopBtn.style.display = 'none';
+    }
+  });
+
+  backToTopBtn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+</body>
+</html>
